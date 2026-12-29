@@ -2,9 +2,11 @@
 title: ACoT-VLA 文档
 ---
 
-# ACoT-VLA 文档站
+# ACoT-VLA 中文源码导读
 
-**ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models**（[arXiv 2601.11404](https://arxiv.org/abs/2601.11404v2)）——官方实现的**使用说明与实现细节**文档。
+**ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models**（[arXiv 2601.11404](https://arxiv.org/abs/2601.11404v2)）——基于 [AgibotTech 官方实现](https://github.com/AgibotTech/ACoT-VLA) 整理的中文使用说明与源码导读。
+
+本站是该仓库的文档工程扩展，并非上游团队的官方文档站。原论文、模型实现及基准结果归上游作者；本站聚焦代码阅读、交互式架构图与文档体验。
 
 本站在信息架构与表达方式上对标 DeepWiki(openpi) 风格：总览页 + 模块深潜页 + 术语/FAQ 附录，所有概念配 Mermaid 图，细节可追溯到真实源码（`文件:行号` 由脚本自动校验）。内容核验于源码基线 `cb9d195`。
 
@@ -46,6 +48,7 @@ npm run build        # 产物在 docs/.vitepress/dist/
 
 ## 相关链接
 
-- GitHub 仓库：[AgibotTech/ACoT-VLA](https://github.com/AgibotTech/ACoT-VLA)
+- 中文导读仓库：[v34288154-eng/ACoT-VLA](https://github.com/v34288154-eng/ACoT-VLA)
+- 上游原始仓库：[AgibotTech/ACoT-VLA](https://github.com/AgibotTech/ACoT-VLA)
 - 论文：[arXiv 2601.11404](https://arxiv.org/abs/2601.11404v2) ｜ [HuggingFace Papers](https://huggingface.co/papers/2601.11404)
 - 竞赛：[AgiBot World Challenge @ ICRA 2026 (Reasoning to Action)](https://agibot-world.com/challenge2026)
