@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "ACoT-VLA 官方文档站(DeepWiki 风格,中文单语) - 基于 VitePress + Mermaid",
+  "description": "ACoT-VLA 中文源码导读与交互式文档站(DeepWiki 风格) - 基于 VitePress + Mermaid",
   "scripts": {
     "dev": "vitepress dev docs --port 5173",
     "build": "vitepress build docs",
