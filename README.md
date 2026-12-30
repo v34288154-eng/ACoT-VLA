@@ -9,7 +9,7 @@
 
 ## 项目入口 | Project links
 
-- [GitHub Pages 文档地址（在线状态待核验）](https://v34288154-eng.github.io/ACoT-VLA/)
+- [在线文档（GitHub Pages）](https://v34288154-eng.github.io/ACoT-VLA/)
 - [文档源码](docs-site/) · [上游代码](https://github.com/AgibotTech/ACoT-VLA) · [原论文](https://arxiv.org/abs/2601.11404v2)
 
 ## 本仓库的新增工作 | Repository contributions
